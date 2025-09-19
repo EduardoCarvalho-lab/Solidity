@@ -1,0 +1,66 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "comprar",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "dono",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"RefriToken.sol": "RefriToken"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"RefriToken.sol": {
+			"keccak256": "0xccc0da76642b06ce45c9751a6ac424fa319ac3b03e0e198c2a9784de86612f43",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://78608537716aec043a84fc933d3bf175e4c654511262b5ec1398282a53444d03",
+				"dweb:/ipfs/QmbRvdc1i6B8qikMwDaVeW1xDtWGcgnajemw6mR8zRjX8H"
+			]
+		}
+	},
+	"version": 1
+}
