@@ -39,7 +39,7 @@
 	},
 	"settings": {
 		"compilationTarget": {
-			"RefriToken.sol": "RefriToken"
+			"contracts/RefriToken.sol": "RefriToken"
 		},
 		"evmVersion": "prague",
 		"libraries": {},
@@ -53,7 +53,7 @@
 		"remappings": []
 	},
 	"sources": {
-		"RefriToken.sol": {
+		"contracts/RefriToken.sol": {
 			"keccak256": "0xccc0da76642b06ce45c9751a6ac424fa319ac3b03e0e198c2a9784de86612f43",
 			"license": "MIT",
 			"urls": [
