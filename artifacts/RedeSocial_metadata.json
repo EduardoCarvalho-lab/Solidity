@@ -1,0 +1,82 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_perfil",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "_dono",
+						"type": "address"
+					}
+				],
+				"name": "guardar",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "recuperar",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "_pefil",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "_dono",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/redeSocial.sol": "RedeSocial"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/redeSocial.sol": {
+			"keccak256": "0x554114c0deac1fa10d3acad5b42adca3c1929d9bc5645a8fcef903cd4289e40f",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://ae91a39423245eedfe831c96e7e7605bf8b6070459c6c847b0ccdeff1bd88cab",
+				"dweb:/ipfs/QmVN3BQXANjsMb37wtUyZUBqW1yvVQo5oEaCqiqkipLGcY"
+			]
+		}
+	},
+	"version": 1
+}

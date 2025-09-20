@@ -1,0 +1,44 @@
+{
+  "name": "RedeSocial",
+  "address": "0x0fC5025C764cE34df352757e82f7B5c4Df39A836",
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "string",
+          "name": "_perfil",
+          "type": "string"
+        },
+        {
+          "internalType": "address",
+          "name": "_dono",
+          "type": "address"
+        }
+      ],
+      "name": "guardar",
+      "outputs": [],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    },
+    {
+      "inputs": [],
+      "name": "recuperar",
+      "outputs": [
+        {
+          "internalType": "string",
+          "name": "_pefil",
+          "type": "string"
+        },
+        {
+          "internalType": "address",
+          "name": "_dono",
+          "type": "address"
+        }
+      ],
+      "stateMutability": "view",
+      "type": "function"
+    }
+  ],
+  "filePath": "default_workspace/contracts/redeSocial.sol",
+  "pinnedAt": 1758327165602
+}
