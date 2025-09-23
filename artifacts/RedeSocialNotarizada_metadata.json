@@ -1,0 +1,170 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [
+					{
+						"internalType": "uint256",
+						"name": "_preco",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "nonpayable",
+				"type": "constructor"
+			},
+			{
+				"anonymous": false,
+				"inputs": [
+					{
+						"indexed": false,
+						"internalType": "string",
+						"name": "_perfil",
+						"type": "string"
+					},
+					{
+						"indexed": false,
+						"internalType": "address",
+						"name": "_dono",
+						"type": "address"
+					}
+				],
+				"name": "Guardado",
+				"type": "event"
+			},
+			{
+				"inputs": [],
+				"name": "criador",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "dono",
+				"outputs": [
+					{
+						"internalType": "address",
+						"name": "",
+						"type": "address"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_perfil",
+						"type": "string"
+					},
+					{
+						"internalType": "address",
+						"name": "_dono",
+						"type": "address"
+					}
+				],
+				"name": "guardar",
+				"outputs": [],
+				"stateMutability": "payable",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "perfil",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "preco",
+				"outputs": [
+					{
+						"internalType": "uint256",
+						"name": "",
+						"type": "uint256"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [],
+				"name": "utilizado",
+				"outputs": [
+					{
+						"internalType": "bool",
+						"name": "",
+						"type": "bool"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {
+				"constructor": {
+					"details": "Armazena o preco e criador para usar o contrato"
+				},
+				"guardar(string,address)": {
+					"details": "Permite salvar um nome de perfil associado a um endereco de carteira. Requer que seja enviado o valor definido no construtor do contrato.",
+					"params": {
+						"_dono": "Endereco da carteira do dono do perfil.",
+						"_perfil": "String representando o nome do perfil a ser salvo."
+					}
+				}
+			},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/RedeSocialNotarizada5.sol": "RedeSocialNotarizada"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/RedeSocialNotarizada5.sol": {
+			"keccak256": "0x7cfca39793b4b3e125f2b2fad48c1a7621b21512d5d6104722b4390c2389aada",
+			"license": "GPL-3.0",
+			"urls": [
+				"bzz-raw://9f91e33b5bc803d7b646819359386c5865f4c3f5f2c6409f0ec8db5feac9e289",
+				"dweb:/ipfs/QmcmczzG8iqXmEf5JNZUj2qvVxwvhXcTU7Rotp53XQ994s"
+			]
+		}
+	},
+	"version": 1
+}
